@@ -1,0 +1,11 @@
+{
+  "name": "ME Maintenance Management System",
+  "description": "Sistem Manajemen Pemeliharaan dan Pelaporan ME (Mechanical Electrical) untuk Teknisi dan Manager menggunakan integrasi Google Sheets & Drive.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
